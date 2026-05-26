@@ -1,0 +1,9 @@
+{
+  "name": "practica2-node",
+  "version": "1.0.0",
+  "description": "API Express basica con Docker",
+  "main": "server.js",
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}
